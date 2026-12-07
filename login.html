@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | Nexus ERP</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <main class="auth-layout">
+        <section class="brand-panel">
+            <a href="login.html" class="brand">
+                <span class="brand-symbol">N</span>
+                <span>Nexus<span class="brand-light">ERP</span></span>
+            </a>
+
+            <div class="brand-content">
+                <span class="eyebrow">GESTÃO INTELIGENTE</span>
+                <h1>Seu negócio.<br>Em perfeita <span>conexão.</span></h1>
+                <p>Organize clientes, acompanhe vendas e entenda os resultados do seu negócio em um só lugar.</p>
+
+                <div class="feature">
+                    <span class="feature-icon">↗</span>
+                    <div>
+                        <strong>Tenha uma visão completa</strong>
+                        <p>Informações importantes em um só lugar.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <span class="feature-icon">✓</span>
+                    <div>
+                        <strong>Organize sua operação</strong>
+                        <p>Mais controle para decisões melhores.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="brand-footer">Nexus ERP · Projeto demonstrativo</p>
+        </section>
+
+        <section class="form-panel">
+            <div class="mobile-brand">
+                <span class="brand-symbol">N</span>
+                <span>Nexus<span class="brand-light">ERP</span></span>
+            </div>
+
+            <div class="auth-card">
+                <div class="form-heading">
+                    <span class="eyebrow" id="form-eyebrow">BEM-VINDO DE VOLTA</span>
+                    <h2 id="form-title">Que bom ter você aqui.</h2>
+                    <p id="form-description">Entre com seus dados para acessar o sistema.</p>
+                </div>
+
+                <div class="form-tabs">
+                    <button type="button" id="login-tab" class="tab active">Entrar</button>
+                    <button type="button" id="register-tab" class="tab">Criar conta</button>
+                </div>
+
+                <form id="auth-form">
+                    <div class="field" id="name-field" hidden>
+                        <label for="name">Nome completo</label>
+                        <input type="text" id="name" autocomplete="name"
+                            placeholder="Como podemos te chamar?">
+                    </div>
+
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" autocomplete="email"
+                            placeholder="voce@exemplo.com" required>
+                    </div>
+
+                    <div class="field">
+                        <div class="label-row">
+                            <label for="password">Senha</label>
+                            <button type="button" id="forgot-password" class="text-button">
+                                Esqueci minha senha
+                            </button>
+                        </div>
+
+                        <div class="password-wrap">
+                            <input type="password" id="password"
+                                autocomplete="current-password"
+                                placeholder="Sua senha" minlength="6" required>
+                            <button type="button" id="toggle-password"
+                                class="show-password">Mostrar</button>
+                        </div>
+                    </div>
+
+                    <div class="field" id="confirm-field" hidden>
+                        <label for="confirm-password">Confirmar senha</label>
+                        <input type="password" id="confirm-password"
+                            autocomplete="new-password"
+                            placeholder="Digite a senha novamente" minlength="6">
+                    </div>
+
+                    <label class="remember-row" id="remember-row">
+                        <input type="checkbox" id="remember">
+                        <span>Manter conectado neste dispositivo</span>
+                    </label>
+
+                    <button type="submit" class="submit-button" id="submit-button">
+                        Entrar na minha conta <span>→</span>
+                    </button>
+
+                    <p class="form-message" id="form-message" role="status"></p>
+                </form>
+
+                <p class="switch-text" id="switch-text">
+                    Ainda não tem uma conta?
+                    <button type="button" id="switch-button">Cadastre-se</button>
+                </p>
+
+                <p class="security-note">
+                    ◇ Interface demonstrativa · Autenticação não configurada
+                </p>
+            </div>
+
+            <footer class="page-footer">
+                © 2026 Nexus ERP · Projeto demonstrativo
+            </footer>
+        </section>
+    </main>
+
+    <script src="login.js"></script>
+</body>
+</html>

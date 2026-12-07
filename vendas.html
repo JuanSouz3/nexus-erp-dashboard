@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendas | Nexus ERP</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+        <h1>Vendas</h1>
+
+        <section class="card">
+            <h2>Gestão de vendas</h2>
+            <p>Acompanhe as vendas registradas no sistema.</p>
+        </section>
+
+        <section class="card">
+            <div class="section-header">
+                <div>
+                    <h2>Vendas cadastradas</h2>
+                    <p>Histórico demonstrativo de vendas.</p>
+                </div>
+                <button type="button" class="btn-primary"
+                    id="new-sale-button">+ Nova venda</button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Produto</th>
+                            <th>Valor unitário</th>
+                            <th>Quantidade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Produto A</td>
+                            <td>R$ 100,00</td>
+                            <td>2</td>
+                            <td>R$ 200,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="demo-note">Os valores são exemplos e não representam vendas reais.</p>
+        </section>
+    </main>
+
+    <script src="../assets/script.js"></script>
+</body>
+</html>

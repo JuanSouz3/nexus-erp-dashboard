@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes | Nexus ERP</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+        <h1>Clientes</h1>
+
+        <section class="card">
+            <h2>Gestão de clientes</h2>
+            <p>Consulte e organize os clientes do seu negócio.</p>
+        </section>
+
+        <section class="card">
+            <div class="section-header">
+                <div>
+                    <h2>Clientes cadastrados</h2>
+                    <p>Lista demonstrativa de clientes.</p>
+                </div>
+                <button type="button" class="btn-primary"
+                    id="new-client-button">+ Novo cliente</button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Telefone</th>
+                            <th>E-mail</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>João Silva</td>
+                            <td>(48) 90000-0000</td>
+                            <td>joao@example.com</td>
+                            <td class="actions">
+                                <button type="button" class="edit-button">Editar</button>
+                                <button type="button" class="btn-danger delete-button">Excluir</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="demo-note">Os dados são ilustrativos. As ações serão implementadas posteriormente.</p>
+        </section>
+    </main>
+
+    <script src="../assets/script.js"></script>
+</body>
+</html>
